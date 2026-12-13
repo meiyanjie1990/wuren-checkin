@@ -2210,6 +2210,16 @@
       "actual": null,
       "winners": [],
       "revealed": false
+    },
+    "2026-12-13": {
+      "weekStart": "2026-12-14",
+      "weekEnd": "2026-12-20",
+      "preds": {
+        "石维婧": 45
+      },
+      "actual": null,
+      "winners": [],
+      "revealed": false
     }
   },
   "comments": {
