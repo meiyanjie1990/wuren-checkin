@@ -2393,9 +2393,11 @@
         "王珂": 35,
         "梅妍洁": 36
       },
-      "actual": null,
-      "winners": [],
-      "revealed": false
+      "actual": 49,
+      "winners": [
+        "石维婧"
+      ],
+      "revealed": true
     }
   },
   "comments": {
